@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "source": "https://www.google.com/maps?cid=10339470038287765522",
+    "method": "親によるGoogleマップ公開表示の直接確認",
+    "csvName": "ズッカ・ダ・ヴィーノ｜京都の四季を感じるイタリアン 祇園八坂",
+    "weeklyHours": {
+      "日曜日の営業時間": "12:00-14:00, 18:00-22:00",
+      "月曜日の営業時間": "12:00-14:00, 18:00-22:00",
+      "火曜日の営業時間": "12:00-14:00, 18:00-22:00",
+      "水曜日の営業時間": "12:00-14:00, 18:00-22:00",
+      "木曜日の営業時間": "12:00-14:00, 18:00-22:00",
+      "金曜日の営業時間": "12:00-14:00, 18:00-22:00",
+      "土曜日の営業時間": "12:00-14:00, 18:00-22:00"
+    },
+    "checkedDate": "2026-12-03"
+  },
+  "sources": [
+    "https://zuccadavi.exblog.jp/18698976/",
+    "https://tabelog.com/kyoto/A2601/A260301/26021868/",
+    "https://www.google.com/maps?cid=10339470038287765522"
+  ],
+  "photoSource": {
+    "folder": "16QN2xaQjavuDFd-uBEOD-KMOOzMLnoCc",
+    "hero": {
+      "driveId": "1-qBrP_OI9rNOJFIih9Z54G_NgxDSll0Z",
+      "title": "IMG_8241.PNG",
+      "width": 1179,
+      "height": 872
+    },
+    "detail": {
+      "driveId": "1FVEs3ve-8-gqqyvvfd6oOW2zH2kMYUPM",
+      "title": "IMG_8238.PNG",
+      "width": 1179,
+      "height": 1045
+    }
+  },
+  "omissions": [
+    "一休は公式が予約休止と明記するため予約先にしない。",
+    "Google Maps公開名・公開NAPを確認。通常営業時間はGoogle最新CSVを優先し、公式・投稿の旧時刻はサイト本文から除外。祝日・臨時変更は予約時確認。",
+    "Googleは夜18:00開店、公式ブログは18:30一斉開始。旧一斉開始時刻を本文には固定せず、予約時にコース開始時刻を確認する案内に統一。"
+  ],
+  "instagramDirectProfileVerified": true
+}
